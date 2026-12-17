@@ -4,9 +4,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CanguilitosLocos67</title>
     <style>
-        html {
-            scroll-behavior: smooth;
-        }
         body {
             margin: 0;
             width: 100%;
@@ -33,36 +30,6 @@
             height: 260px;
             width: auto;
             object-fit: contain;
-        }
-        .pildoras-nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
-            padding: 15px 10px;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            background: rgba(255, 248, 235, 0.92);
-            backdrop-filter: blur(6px);
-            box-shadow: 0 4px 12px rgba(230, 138, 0, 0.25);
-        }
-        .pildora {
-            display: inline-block;
-            padding: 10px 22px;
-            border-radius: 50px;
-            background: linear-gradient(135deg, #FF5500, #E68A00);
-            color: #FFFFFF;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 15px;
-            box-shadow: 0 4px 10px rgba(255, 85, 0, 0.3);
-            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-        }
-        .pildora:hover {
-            transform: translateY(-3px) scale(1.05);
-            box-shadow: 0 6px 15px rgba(255, 85, 0, 0.45);
-            background: linear-gradient(135deg, #FF4D4D, #FF7700);
         }
         .pildora-badge {
             display: inline-block;
@@ -114,40 +81,19 @@
                 width: 100% !important;
                 box-sizing: border-box;
             }
-            .pildora {
-                padding: 8px 16px;
-                font-size: 13px;
-            }
         }
     </style>
 </head>
 <body>
-<a name="inicio" id="inicio"></a>
-
-<nav class="pildoras-nav">
-    <a href="#inicio" class="pildora">Inicio</a>
-    <a href="#historia" class="pildora">Historia</a>
-    <a href="#menu" class="pildora">Menú</a>
-    <a href="#preparacion" class="pildora">Preparación</a>
-    <a href="#nosotros" class="pildora">¿Por qué nosotros?</a>
-    <a href="#llavero" class="pildora">Llavero NFC</a>
-</nav>
-
 <center>
     <font face="Trebuchet MS" color="#E68A00"><h1><u><b>Canguilitos Locos</b></u></h1></font>
     <font face="Trebuchet MS" color="#FF5500"><h2>¡Diversión y sabor en cada bolsita!</h2></font>
-    <div class="contenedor-pildoras">
-        <span class="pildora-badge pildora-roja">Recién hechos</span>
-        <span class="pildora-badge pildora-verde">Precios accesibles</span>
-        <span class="pildora-badge pildora-azul">100% crujientes</span>
-    </div>
     <hr width="80%" color="#E68A00">
     <br>
 
     <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
         <tr>
             <td align="center">
-                <a name="historia" id="historia"></a>
                 <font face="Trebuchet MS" color="#E68A00"><h2>¿Por qué elegimos este nombre?</h2></font>
                 <div class="contenedor-pildoras">
                     <span class="pildora-badge">Original</span>
@@ -175,7 +121,6 @@
     <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
         <tr>
             <td align="center" colspan="2">
-                <a name="menu" id="menu"></a>
                 <font face="Trebuchet MS" color="#FF4D4D"><h1>Menú</h1></font>
                 <font face="Trebuchet MS" color="#1C2833" size="3">
                     <p align="center">Hemos establecido precios accesibles para que todas las personas puedan disfrutar de nuestros canguiles.</p>
@@ -241,7 +186,6 @@
     <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
         <tr>
             <td align="center" colspan="2">
-                <a name="preparacion" id="preparacion"></a>
                 <font face="Trebuchet MS" color="#FF5500"><h1>Preparación</h1></font>
             </td>
         </tr>
@@ -288,13 +232,7 @@
     <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
         <tr>
             <td align="center">
-                <a name="nosotros" id="nosotros"></a>
                 <font face="Verdana" size="6" color="#FF5500"><p><b>Somos los mejores, pero...<br>¿Por qué somos mejores?</b></p></font>
-                <div class="contenedor-pildoras">
-                    <span class="pildora-badge pildora-verde">Bueno</span>
-                    <span class="pildora-badge pildora-azul">Bonito</span>
-                    <span class="pildora-badge pildora-roja">Barato</span>
-                </div>
                 <font face="Trebuchet MS" size="4" color="#1C2833">
                     <p align="center"><b>
                         Nosotros nos centramos en lo que busca el cliente, las tres B: Bueno, Bonito y Barato. Destacamos por la calidad de nuestros productos, la buena atención al cliente, la creatividad y la responsabilidad en cada venta. Además, queremos demostrar que con esfuerzo, organización y trabajo en equipo podemos desarrollar una idea de negocio que satisfaga los gustos de nuestros consumidores y nos permita crecer como pequeños emprendedores.
@@ -309,8 +247,6 @@
     <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
         <tr>
             <td align="center">
-                <a name="llavero" id="llavero"></a>
-                <span class="pildora-badge pildora-morada">Tecnología NFC</span>
                 <font face="Trebuchet MS" color="#E68A00"><h1>Llavero NFC</h1></font>
                 <img src="Llavero.png" width="450" height="600" alt="Llavero NFC">
             </td>
@@ -322,8 +258,6 @@
     <font face="Trebuchet MS" color="#E68A00"><h2>¡Gracias por apoyar nuestro emprendimiento!</h2></font>
     <font face="Trebuchet MS" color="#FF5500" size="4"><h3>Canguilitos Locos, ¡diversión y sabor en cada bolsita!</h3></font>
     <br>
-    <a href="#inicio" class="pildora">Volver arriba</a>
-    <br><br>
 </center>
 </body>
 </html>
