@@ -9,9 +9,7 @@
         }
         body {
             margin: 0;
-            padding: 20px 10px;
             width: 100%;
-            box-sizing: border-box;
             font-family: "Trebuchet MS", sans-serif;
             background-image: url("fon3.jpg");
             background-attachment: fixed;
@@ -19,70 +17,244 @@
             background-repeat: no-repeat;
             background-position: center;
         }
+        table {
+            max-width: 850px;
+            margin: 0 auto;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+        img, video {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+        .producto-img {
+            height: 260px;
+            width: auto;
+            object-fit: contain;
+        }
         .pildoras-nav {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             gap: 10px;
-            max-width: 850px;
-            margin: 15px auto 25px auto;
-            padding: 12px 15px;
-            background-color: rgba(255, 248, 235, 0.92);
-            border-radius: 50px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            padding: 15px 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 248, 235, 0.92);
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 12px rgba(230, 138, 0, 0.25);
         }
-        .pildora-link {
-            text-decoration: none;
-            background-color: #E68A00;
-            color: #FFFFFF;
-            padding: 10px 20px;
+        .pildora {
+            display: inline-block;
+            padding: 10px 22px;
             border-radius: 50px;
+            background: linear-gradient(135deg, #FF5500, #E68A00);
+            color: #FFFFFF;
+            text-decoration: none;
             font-weight: bold;
             font-size: 15px;
-            transition: transform 0.2s, background-color 0.2s;
-            display: inline-block;
+            box-shadow: 0 4px 10px rgba(255, 85, 0, 0.3);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
         }
-        .pildora-link:hover {
-            background-color: #FF5500;
-            transform: scale(1.06);
+        .pildora:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 15px rgba(255, 85, 0, 0.45);
+            background: linear-gradient(135deg, #FF4D4D, #FF7700);
         }
-        .pildora-tag {
+        .pildora-badge {
             display: inline-block;
-            background-color: #FF5500;
-            color: #FFFFFF;
-            padding: 6px 16px;
+            padding: 5px 14px;
             border-radius: 50px;
-            font-size: 13px;
+            font-size: 12px;
             font-weight: bold;
-            margin: 4px;
+            color: #FFFFFF;
+            background: #FF5500;
+            margin: 4px 3px 8px 3px;
             letter-spacing: 0.5px;
+            text-transform: uppercase;
         }
         .pildora-precio {
             display: inline-block;
-            background-color: #1C2833;
-            color: #FFE8C2;
-            padding: 8px 22px;
+            padding: 6px 16px;
             border-radius: 50px;
-            font-size: 18px;
+            font-size: 16px;
             font-weight: bold;
-            margin: 8px 0;
+            color: #FFF8EB;
+            background: #E68A00;
+            margin-bottom: 8px;
         }
-        .pildora-paso {
-            display: inline-block;
-            background-color: #E68A00;
-            color: #FFFFFF;
-            padding: 6px 18px;
-            border-radius: 50px;
-            font-size: 14px;
-            font-weight: bold;
-            margin-bottom: 10px;
+        .pildora-verde {
+            background: #27AE60;
         }
-        .pildora-valor {
-            display: inline-block;
-            background-color: #FFE8C2;
-            color: #D35400;
-            border: 2px solid #E68A00;
-            padding: 8px 20px;
-            border-radius: 50px;
-            font-size: 15px;
-            font-weight: bold;
+        .pildora-roja {
+            background: #FF4D4D;
+        }
+        .pildora-azul {
+            background: #2980B9;
+        }
+        .pildora-morada {
+            background: #8E44AD;
+        }
+        .contenedor-pildoras {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin: 12px 0;
+        }
+        @media (max-width: 600px) {
+            table {
+                width: 95% !important;
+            }
+            td {
+                display: block;
+                width: 100% !important;
+                box-sizing: border-box;
+            }
+            .pildora {
+                padding: 8px 16px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+<a name="inicio" id="inicio"></a>
+
+<nav class="pildoras-nav">
+    <a href="#inicio" class="pildora">Inicio</a>
+    <a href="#historia" class="pildora">Historia</a>
+    <a href="#menu" class="pildora">Menú</a>
+    <a href="#preparacion" class="pildora">Preparación</a>
+    <a href="#nosotros" class="pildora">¿Por qué nosotros?</a>
+    <a href="#llavero" class="pildora">Llavero NFC</a>
+</nav>
+
+<center>
+    <font face="Trebuchet MS" color="#E68A00"><h1><u><b>Canguilitos Locos</b></u></h1></font>
+    <font face="Trebuchet MS" color="#FF5500"><h2>¡Diversión y sabor en cada bolsita!</h2></font>
+    <div class="contenedor-pildoras">
+        <span class="pildora-badge pildora-roja">Recién hechos</span>
+        <span class="pildora-badge pildora-verde">Precios accesibles</span>
+        <span class="pildora-badge pildora-azul">100% crujientes</span>
+    </div>
+    <hr width="80%" color="#E68A00">
+    <br>
+
+    <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
+        <tr>
+            <td align="center">
+                <a name="historia" id="historia"></a>
+                <font face="Trebuchet MS" color="#E68A00"><h2>¿Por qué elegimos este nombre?</h2></font>
+                <div class="contenedor-pildoras">
+                    <span class="pildora-badge">Original</span>
+                    <span class="pildora-badge pildora-morada">10 integrantes</span>
+                    <span class="pildora-badge pildora-roja">Trabajo en equipo</span>
+                </div>
+                <img src="qwe.png" width="420" height="210" alt="Canguilitos Locos">
+                <br><br>
+                <font face="Trebuchet MS" color="#1C2833" size="4">
+                    <p align="center"><b>
+                        Elegimos el nombre “Canguilitos Locos” porque nos pareció divertido, original y llamativo desde el primer momento. Queremos que nuestro emprendimiento transmita alegría, cercanía y buenos momentos, invitando a las personas a salir de lo común y disfrutar de canguiles con diferentes sabores y combinaciones sorprendentes.
+                    </b></p>
+                    <p align="center"><b>
+                        Además, es un nombre fácil de recordar que se queda en la mente de quienes nos prueban y representa la creatividad, la chispa y el entusiasmo de nuestro grupo de 10 integrantes. Cada uno aporta su talento, ideas y esfuerzo, trabajando juntos en equipo para hacer crecer este proyecto y convertir cada bolsita de canguil en una experiencia deliciosa y memorable.
+                    </b></p>
+                </font>
+                <br>
+                <video src="huabro.mp4" width="640" controls loop></video>
+            </td>
+        </tr>
+    </table>
+    <hr width="80%" color="#E68A00">
+    <br>
+
+    <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
+        <tr>
+            <td align="center" colspan="2">
+                <a name="menu" id="menu"></a>
+                <font face="Trebuchet MS" color="#FF4D4D"><h1>Menú</h1></font>
+                <font face="Trebuchet MS" color="#1C2833" size="3">
+                    <p align="center">Hemos establecido precios accesibles para que todas las personas puedan disfrutar de nuestros canguiles.</p>
+                </font>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" valign="top" width="50%">
+                <table width="100%" border="1" cellpadding="12" bordercolor="#E68A00" bgcolor="#FFE8C2">
+                    <tr>
+                        <td align="center">
+                            <span class="pildora-badge pildora-verde">Pequeño</span><br>
+                            <img src="can.png" class="producto-img" width="210" height="300" alt="Canguil Pequeño"><br><br>
+                            <span class="pildora-precio">$0.75</span><br>
+                            <font face="Trebuchet MS" color="#1C2833" size="2">Ideal para niños o antojo rápido en el recreo.</font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+            <td align="center" valign="top" width="50%">
+                <table width="100%" border="1" cellpadding="12" bordercolor="#E68A00" bgcolor="#FFE8C2">
+                    <tr>
+                        <td align="center">
+                            <span class="pildora-badge pildora-azul">Mediano</span><br>
+                            <img src="can1.png" class="producto-img" width="210" height="300" alt="Canguil Mediano"><br><br>
+                            <span class="pildora-precio">$1.25</span><br>
+                            <font face="Trebuchet MS" color="#1C2833" size="2">Perfecto para estudiantes y tardes tranquilas.</font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td align="center" valign="top" width="50%">
+                <table width="100%" border="1" cellpadding="12" bordercolor="#E68A00" bgcolor="#FFE8C2">
+                    <tr>
+                        <td align="center">
+                            <span class="pildora-badge pildora-roja">Grande • Favorito</span><br>
+                            <img src="can2.png" class="producto-img" width="210" height="300" alt="Canguil Grande"><br><br>
+                            <span class="pildora-precio">$2.50</span><br>
+                            <font face="Trebuchet MS" color="#1C2833" size="2">Ideal para quienes comen bastante o ver películas.</font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+            <td align="center" valign="top" width="50%">
+                <table width="100%" border="1" cellpadding="12" bordercolor="#E68A00" bgcolor="#FFE8C2">
+                    <tr>
+                        <td align="center">
+                            <span class="pildora-badge pildora-morada">Familiar</span><br>
+                            <img src="can3.png" class="producto-img" width="210" height="300" alt="Canguil Familiar"><br><br>
+                            <span class="pildora-precio">$3.20</span><br>
+                            <font face="Trebuchet MS" color="#1C2833" size="2">Para compartir entre amigos o en grupo.</font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <hr width="80%" color="#E68A00">
+    <br>
+
+    <table width="85%" bgcolor="#FFF8EB" cellpadding="20">
+        <tr>
+            <td align="center" colspan="2">
+                <a name="preparacion" id="preparacion"></a>
+                <font face="Trebuchet MS" color="#FF5500"><h1>Preparación</h1></font>
+            </td>
+        </tr>
+        <tr>
+            <td width="50%" align="center" valign="top">
+                <span class="pildora-badge">Paso 1</span><br>
+                <img src="1.png" width="240" height="180" alt="Paso 1"><br><br>
+                <font face="Trebuchet MS" color="#1C2833" size="3">
+                    <b>Calentar el aceite:</b><br>
+                    Se coloca una cantidad moderada de aceite en el sartén a fuego medio y se deja calentar bien hasta que esté listo para recibir los granos, asegurando que toda la base quede cubierta.
+                </font>
+            </td>
+            <td width="50%" align="center" valign="top">
+                <span class="pildora-badge pildora-roja">Paso 2</span><br>
+                <img src="2.png" width="240" height="180" alt="Paso 2"><br><br>
+                <font face="Trebuchet MS" color="#1C28
